@@ -888,6 +888,18 @@
     "sample": false
   },
   {
+    "id": "brisca-f1-mildenhall-stadium-2026-10-17",
+    "name": "World Championship Qualifier 27 & Shootout Stage 2 (F1, Bangers Back to Basics)",
+    "trackId": "mildenhall-stadium",
+    "seriesId": "brisca-f1",
+    "startDate": "2026-10-17",
+    "endDate": "2026-10-17",
+    "gates": null,
+    "price": null,
+    "ticketUrl": null,
+    "sample": false
+  },
+  {
     "id": "venue-castle-combe-2026-10-17",
     "name": "Advantage Motorsport Future Classics",
     "trackId": "castle-combe",
@@ -898,18 +910,6 @@
     "gates": null,
     "price": null,
     "ticketUrl": "https://www.castlecombecircuit.co.uk",
-    "sample": false
-  },
-  {
-    "id": "brisca-f1-mildenhall-stadium-2026-10-17",
-    "name": "World Championship Qualifier 27 & Shootout Stage 2 (F1, Bangers Back to Basics)",
-    "trackId": "mildenhall-stadium",
-    "seriesId": "brisca-f1",
-    "startDate": "2026-10-17",
-    "endDate": "2026-10-17",
-    "gates": null,
-    "price": null,
-    "ticketUrl": null,
     "sample": false
   },
   {
@@ -1043,6 +1043,19 @@
     "sample": false
   },
   {
+    "id": "venue-pembrey-2027-03-06-13000",
+    "name": "Car Tracdayz",
+    "trackId": "pembrey",
+    "seriesId": "venue",
+    "raceType": "circuit",
+    "startDate": "2027-03-06",
+    "endDate": "2027-03-06",
+    "gates": null,
+    "price": null,
+    "ticketUrl": "https://www.pembreycircuit.co.uk//racing/car-trackday-6-March-2027",
+    "sample": false
+  },
+  {
     "id": "venue-pembrey-2027-03-14-12212",
     "name": "Kath Curzon Memorial Tarmac Rally Stages",
     "trackId": "pembrey",
@@ -1059,16 +1072,19 @@
     "sample": false
   },
   {
-    "id": "venue-pembrey-2027-03-20-13000",
-    "name": "Car Tracdayz",
+    "id": "venue-pembrey-2027-03-19-13085",
+    "name": "Pre-Season - General Testing Trucks",
     "trackId": "pembrey",
     "seriesId": "venue",
     "raceType": "circuit",
-    "startDate": "2027-03-20",
+    "startDate": "2027-03-19",
     "endDate": "2027-03-20",
     "gates": null,
-    "price": null,
-    "ticketUrl": "https://www.pembreycircuit.co.uk//racing/car-trackday-20-March-2027",
+    "price": {
+      "adult": 420.0,
+      "currency": "GBP"
+    },
+    "ticketUrl": "https://www.pembreycircuit.co.uk//racing/pre-season-general-testing-trucks-19-march-2027",
     "sample": false
   },
   {
@@ -1085,16 +1101,15 @@
     "sample": false
   },
   {
-    "id": "venue-goodwood-2027-04-10",
-    "name": "Goodwood Members' Meeting 2027",
-    "trackId": "goodwood",
-    "seriesId": "venue",
-    "raceType": "circuit",
+    "id": "british-gt-snetterton-2027-04-10",
+    "name": "British GT — Snetterton",
+    "trackId": "snetterton",
+    "seriesId": "british-gt",
     "startDate": "2027-04-10",
     "endDate": "2027-04-11",
     "gates": null,
     "price": null,
-    "ticketUrl": "https://www.goodwood.com/motorsport/members-meeting/",
+    "ticketUrl": "https://www.snetterton.co.uk",
     "sample": false
   },
   {
@@ -1111,15 +1126,16 @@
     "sample": false
   },
   {
-    "id": "british-gt-snetterton-2027-04-10",
-    "name": "British GT — Snetterton",
-    "trackId": "snetterton",
-    "seriesId": "british-gt",
+    "id": "venue-goodwood-2027-04-10",
+    "name": "Goodwood Members' Meeting 2027",
+    "trackId": "goodwood",
+    "seriesId": "venue",
+    "raceType": "circuit",
     "startDate": "2027-04-10",
     "endDate": "2027-04-11",
     "gates": null,
     "price": null,
-    "ticketUrl": "https://www.snetterton.co.uk",
+    "ticketUrl": "https://www.goodwood.com/motorsport/members-meeting/",
     "sample": false
   },
   {
@@ -1308,6 +1324,19 @@
     "sample": false
   },
   {
+    "id": "venue-pembrey-2027-06-13-13024",
+    "name": "Supercar Trackday",
+    "trackId": "pembrey",
+    "seriesId": "venue",
+    "raceType": "circuit",
+    "startDate": "2027-06-13",
+    "endDate": "2027-06-13",
+    "gates": null,
+    "price": null,
+    "ticketUrl": "https://www.pembreycircuit.co.uk//racing/supercar-trackday-13-June-2027",
+    "sample": false
+  },
+  {
     "id": "venue-pembrey-2027-06-13-13027",
     "name": "Pembrey Cars and Coffee",
     "trackId": "pembrey",
@@ -1324,31 +1353,6 @@
     "sample": false
   },
   {
-    "id": "venue-pembrey-2027-06-13-13024",
-    "name": "Supercar Trackday",
-    "trackId": "pembrey",
-    "seriesId": "venue",
-    "raceType": "circuit",
-    "startDate": "2027-06-13",
-    "endDate": "2027-06-13",
-    "gates": null,
-    "price": null,
-    "ticketUrl": "https://www.pembreycircuit.co.uk//racing/supercar-trackday-13-June-2027",
-    "sample": false
-  },
-  {
-    "id": "bsb-knockhill-2027-06-18",
-    "name": "British Superbikes — Knockhill",
-    "trackId": "knockhill",
-    "seriesId": "bsb",
-    "startDate": "2027-06-18",
-    "endDate": "2027-06-20",
-    "gates": null,
-    "price": null,
-    "ticketUrl": "https://www.knockhill.com/events/British-Superbike-Championship",
-    "sample": false
-  },
-  {
     "id": "venue-pembrey-2027-06-18-13020",
     "name": "BRH Bike Test Day",
     "trackId": "pembrey",
@@ -1362,6 +1366,18 @@
       "currency": "GBP"
     },
     "ticketUrl": "https://www.pembreycircuit.co.uk//racing/brh-test-day-18-june-2027",
+    "sample": false
+  },
+  {
+    "id": "bsb-knockhill-2027-06-18",
+    "name": "British Superbikes — Knockhill",
+    "trackId": "knockhill",
+    "seriesId": "bsb",
+    "startDate": "2027-06-18",
+    "endDate": "2027-06-20",
+    "gates": null,
+    "price": null,
+    "ticketUrl": "https://www.knockhill.com/events/British-Superbike-Championship",
     "sample": false
   },
   {
@@ -1508,19 +1524,6 @@
     "sample": false
   },
   {
-    "id": "venue-pembrey-2027-07-24-13005",
-    "name": "Car Tracdayz",
-    "trackId": "pembrey",
-    "seriesId": "venue",
-    "raceType": "circuit",
-    "startDate": "2027-07-24",
-    "endDate": "2027-07-24",
-    "gates": null,
-    "price": null,
-    "ticketUrl": "https://www.pembreycircuit.co.uk//racing/car-trackday-24-July-2027",
-    "sample": false
-  },
-  {
     "id": "venue-olivers-mount-2027-07-24",
     "name": "Aran Sadler Cock o’ The North",
     "trackId": "oliver-s-mount-racing-circuit",
@@ -1531,6 +1534,19 @@
     "gates": null,
     "price": null,
     "ticketUrl": "https://oliversmount.ticketco.events/uk/en/e/27cotn",
+    "sample": false
+  },
+  {
+    "id": "venue-pembrey-2027-07-24-13005",
+    "name": "Car Tracdayz",
+    "trackId": "pembrey",
+    "seriesId": "venue",
+    "raceType": "circuit",
+    "startDate": "2027-07-24",
+    "endDate": "2027-07-24",
+    "gates": null,
+    "price": null,
+    "ticketUrl": "https://www.pembreycircuit.co.uk//racing/car-trackday-24-July-2027",
     "sample": false
   },
   {
@@ -1827,18 +1843,6 @@
     "sample": false
   },
   {
-    "id": "british-gt-donington-park-2027-10-16",
-    "name": "British GT — Donington Park",
-    "trackId": "donington-park",
-    "seriesId": "british-gt",
-    "startDate": "2027-10-16",
-    "endDate": "2027-10-17",
-    "gates": null,
-    "price": null,
-    "ticketUrl": "https://www.donington-park.co.uk",
-    "sample": false
-  },
-  {
     "id": "venue-pembrey-2027-10-16-13016",
     "name": "Bike Tracdayz",
     "trackId": "pembrey",
@@ -1849,6 +1853,18 @@
     "gates": null,
     "price": null,
     "ticketUrl": "https://www.pembreycircuit.co.uk//racing/bike-trackday-16-October-2027",
+    "sample": false
+  },
+  {
+    "id": "british-gt-donington-park-2027-10-16",
+    "name": "British GT — Donington Park",
+    "trackId": "donington-park",
+    "seriesId": "british-gt",
+    "startDate": "2027-10-16",
+    "endDate": "2027-10-17",
+    "gates": null,
+    "price": null,
+    "ticketUrl": "https://www.donington-park.co.uk",
     "sample": false
   }
 ]
