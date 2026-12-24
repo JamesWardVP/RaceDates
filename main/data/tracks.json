@@ -136,8 +136,8 @@
       "town": "Thruxton",
       "county": "Hampshire",
       "country": "England",
-      "lat": 51.21028,
-      "lng": -1.60056
+      "lat": 51.2031,
+      "lng": -1.6095
     },
     "opened": 1968,
     "capacity": null,
@@ -146,8 +146,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thruxton.jpg?width=900",
     "summary": "The fastest circuit in the UK, averaging well over 110 mph a lap in touring cars.",
     "verified": true,
-    "wikidata": "Q2465788",
-    "wikipedia": "https://en.wikipedia.org/wiki/Thruxton_Circuit"
+    "wikidata": "Q7798612",
+    "wikipedia": "https://en.wikipedia.org/wiki/Thruxton_Karting_Circuit"
   },
   {
     "id": "cadwell-park",
@@ -507,18 +507,18 @@
       "town": "Doune",
       "county": "Stirling",
       "country": "Scotland",
-      "lat": 56.2087,
-      "lng": -4.0739
+      "lat": 56.19,
+      "lng": -4.053
     },
     "opened": 1968,
     "capacity": null,
     "lengthMiles": null,
     "website": null,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferrari%20250%20GTL.jpg?width=900",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Doune%20Castle%20above%20river.jpg?width=900",
     "summary": "Scotland's premier hillclimb course, set in the grounds of Cambusmore estate.",
     "verified": true,
-    "wikidata": "Q5302273",
-    "wikipedia": "https://en.wikipedia.org/wiki/Doune_Hillclimb"
+    "wikidata": "Q1014524",
+    "wikipedia": "https://en.wikipedia.org/wiki/Doune"
   },
   {
     "id": "loton-park",
