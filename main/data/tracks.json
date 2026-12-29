@@ -136,8 +136,8 @@
       "town": "Thruxton",
       "county": "Hampshire",
       "country": "England",
-      "lat": 51.2031,
-      "lng": -1.6095
+      "lat": 51.21028,
+      "lng": -1.60056
     },
     "opened": 1968,
     "capacity": null,
@@ -146,8 +146,8 @@
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thruxton.jpg?width=900",
     "summary": "The fastest circuit in the UK, averaging well over 110 mph a lap in touring cars.",
     "verified": true,
-    "wikidata": "Q7798612",
-    "wikipedia": "https://en.wikipedia.org/wiki/Thruxton_Karting_Circuit"
+    "wikidata": "Q2465788",
+    "wikipedia": "https://en.wikipedia.org/wiki/Thruxton_Circuit"
   },
   {
     "id": "cadwell-park",
@@ -359,18 +359,18 @@
       "town": "Gotherington",
       "county": "Gloucestershire",
       "country": "England",
-      "lat": 51.964,
-      "lng": -2.017
+      "lat": 51.9649,
+      "lng": -2.02615
     },
     "opened": 1938,
     "capacity": null,
     "lengthMiles": 0.7,
     "website": "https://www.prescotthillclimb.co.uk",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Prescott%20hillclimb.jpg?width=900",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/1922%20Bugatti%20T22%20%2820353134361%29.jpg?width=900",
     "summary": "The Bugatti Owners' Club hill climb in the Cotswolds, a fixture since 1938.",
     "verified": true,
-    "wikidata": "Q7240834",
-    "wikipedia": "https://en.wikipedia.org/wiki/Prescott,_Gloucestershire"
+    "wikidata": "Q7240870",
+    "wikipedia": "https://en.wikipedia.org/wiki/Prescott_Speed_Hill_Climb"
   },
   {
     "id": "goodwood",
