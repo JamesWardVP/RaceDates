@@ -44,15 +44,15 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Full_Sutton_Circuit"
   },
   {
-    "qid": "Q2465788",
-    "name": "Q2465788",
-    "lat": 51.210278,
-    "lng": -1.600556,
-    "opened": 1950,
+    "qid": "Q15242554",
+    "name": "Llandow Circuit",
+    "lat": 51.4316,
+    "lng": -3.4978,
+    "opened": null,
     "capacity": null,
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thruxton.jpg?width=900",
-    "website": "https://thruxtonracing.co.uk/",
-    "wikipedia": "https://en.wikipedia.org/wiki/Thruxton_Circuit"
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Llandow%20Test%2C%20Toyota%20Supra.jpg?width=900",
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Llandow_Circuit"
   },
   {
     "qid": "Q7384971",
@@ -64,6 +64,17 @@
     "image": null,
     "website": null,
     "wikipedia": "https://en.wikipedia.org/wiki/Rye_House_Kart_Circuit"
+  },
+  {
+    "qid": "Q7798612",
+    "name": "Thruxton Karting Circuit",
+    "lat": 51.2031,
+    "lng": -1.6095,
+    "opened": null,
+    "capacity": null,
+    "image": null,
+    "website": null,
+    "wikipedia": "https://en.wikipedia.org/wiki/Thruxton_Karting_Circuit"
   },
   {
     "qid": "Q7994200",
